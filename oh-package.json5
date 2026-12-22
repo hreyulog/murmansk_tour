@@ -1,5 +1,6 @@
 {
   "modelVersion": "6.0.2",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Please describe the basic information.",
   "dependencies": {
   },

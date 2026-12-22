@@ -48,4 +48,4 @@ Tourism information from [tour.citymurmansk.ru](https://tour.citymurmansk.ru)
 
 ## License
 
-MIT
+Original work in this repository is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). It permits commercial use, modification, and redistribution subject to its terms, including the exclusion of Anthropic and related parties defined in Section 2. Third-party materials retain their own licenses.
